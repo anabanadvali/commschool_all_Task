@@ -1,7 +1,6 @@
 #1 მოცემულია სიტყვა "ABCD". დაბეჭდე ყველა შესაძლო ვარიანტი და **დაითვალე** რამდენია სულ რაოდენობრივად (უნდა დააბრუნო რიცხვი)
 from importlib import import_module
 from itertools import count, combinations, permutations, repeat
-
 # import itertools
 #
 # word = "ABCD"
@@ -9,6 +8,7 @@ from itertools import count, combinations, permutations, repeat
 # combination = list(itertools.combinations(word, 2))
 # print("კომბინაციები" , combination)
 # print("კომბინაციების რაოდენობა", len(combination))
+
 
 #2 იპოვე მომდევნო კვირის პირველი სამშაბათი, საწყისი თარიღი არის დღევანდელი დღე (ხელით არ გაწეროთ თარიღი)
 # from datetime import datetime, timedelta
