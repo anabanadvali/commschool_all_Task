@@ -1,0 +1,11 @@
+INFO:root:User: ქვა, Computer: მაკრატელი
+INFO:root:Result: User win
+INFO:root:User: მაკრატელი, Computer: ბადე
+INFO:root:Result: User win
+INFO:root:User: ქვა, Computer: ქვა
+INFO:root:Result: Draw
+INFO:root:User: ბადე, Computer: ბადე
+INFO:root:Result: Draw
+INFO:root:User: მაკრატელი, Computer: ბადე
+INFO:root:Result: User win
+INFO:root:Final result: 
