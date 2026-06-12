@@ -150,14 +150,14 @@
 # # ცვლადი შეუსრულებელი თასქებისთვის
 # task_count = 0
 #
-# #ციკლით გადავივლი თითოეულ თასქს
+# # ციკლით გადავივლი თითოეულ თასქს
 # for task in todos:
 #     # აქ ვამოწმებ არის თუ არა თასქი შეუსრულებელი
 #     if task["completed"] == False:
 #         print(task["title"])
 #         # ვზრდი შეუსრულებელ თასქებს
 #         task_count += 1
-# print(task_count)
+# print(f"შენი შეუსრულებელი თასქებია", task_count)
 
 # Task10 ამოიღე ყველა პოსტი https://jsonplaceholder.typicode.com/posts, შემდეგ
 # იპოვე ავტორის სახელი (users API-დან) და დაბეჭდე:
