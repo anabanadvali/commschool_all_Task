@@ -1,0 +1,225 @@
+
+h1 {
+    font-size: 32px;
+    color: #2c3e50;
+    text-align: center;
+}
+
+h2 {
+    font-size: 26px;
+    color: #34495e;
+}
+
+h3 {
+    font-size: 20px;
+    color: #2c3e50;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #2c502d;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+    padding: 5px 10px;
+}
+
+nav a:hover {
+    background-color: #34495e;
+    border-radius: 5px;
+}
+
+.image-gallery {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.gallery-item {
+    width: 48%;
+    background-color: #ffffff;
+    padding: 15px;
+    border: 1px solid #dddddd;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+}
+
+/* ანიმაციის სექცია */
+.animation-section {
+    text-align: center;
+    margin: 60px 0;
+    padding: 40px 20px;
+    background-color: #e8f5e9;
+    border-radius: 8px;
+}
+
+.animation-section h6 {
+    font-size: 10px;
+    color: #7f8c8d;
+    margin-top: 25px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+.animation-text {
+    font-size: 18px;
+    color: #2e7d32;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.css-sun {
+    width: 70px;
+    height: 70px;
+    background-color: #ff5722;
+    border-radius: 50%;
+    margin: 0 auto;
+    animation: sunRise 4s infinite ease-in-out;
+}
+
+@keyframes sunRise {
+    0% {
+        transform: translateY(40px);
+        background-color: #ff5722;
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+        background-color: #ffeb3b;
+    }
+    100% {
+        transform: translateY(-20px);
+        background-color: #ffeb3b;
+        opacity: 0;
+    }
+}
+/* ჰობის გვერდი */
+.hobby-container {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-top: 20px;
+    border: 1px solid #e0e0e0;
+}
+
+.hobby-text {
+    margin-bottom: 20px;
+}
+
+.hobby-gallery {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.hobby-img {
+    width: 23%;
+    height: auto;
+    border: 3px solid #34495e;
+}
+
+/* კონტაქტის გვერდი */
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.contact-info, .contact-form {
+    width: 45%;
+    background-color: #ffffff;
+    padding: 30px;
+    border: 1px solid #e0e0e0;
+}
+
+.input-simulation {
+    width: 100%;
+    height: 40px;
+    background-color: #f9f9f9;
+    border: 1px solid #cccccc;
+    margin-bottom: 15px;
+    padding-left: 10px;
+    padding-top: 10px;
+    color: #999999;
+    font-size: 14px;
+}
+
+.textarea-simulation {
+    height: 100px;
+}
+
+.submit-btn {
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-size: 16px;
+}
+
+.submit-btn:hover {
+    background-color: #1a252f;
+}
+
+/* Footer */
+footer {
+    background-color: #2c502d;
+    color: #ffffff;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 60px;
+}
+
+.footer-logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #bdc3c7;
+}
+
+.social-icons img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    margin: 0 10px;
+}
+
+.social-icons img.instagram-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.social-icons img:hover {
+    transform: scale(1.2);
+}
